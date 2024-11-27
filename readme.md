@@ -1,0 +1,1 @@
+A demo that using chromatic and github action to trigger storybook snpashot updates and automatically capture it in merge request comment section.
